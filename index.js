@@ -2,7 +2,7 @@
 // var array = [ num = [], num2 = [], []]
 
 /* var array = [hio = [0, 1, 2, 3], blo = [1, 0, 1, 2], dol = [2, 1, 0, 1]]
-document.write(array.join("<br>"); */
+document.write(array.join("<br>")); */
 
 /* for (let i = 0; i <= 10; i++) {
     document.write(` ${i} <br> `);
